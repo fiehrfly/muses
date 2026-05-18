@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Just want to message me?
+    url: https://github.com/fiehrfly
+    about: "Drop a comment on my profile, on any commit, or on any open PR — I'll add the resource."
