@@ -44,6 +44,7 @@ These are the safest libraries. Download, drop into your edit, ship.
 | [Free Music Public Domain](sources/free-music-public-domain.md) | Public domain | 💼 yes | not required | Curated PD tracks. Smaller catalog but easy to filter. |
 | [OpenGameArt — Music](sources/opengameart.md) | CC0 / CC-BY / GPL (varies) | varies | ✍️ varies | Aimed at game devs but works for video. Per-track license. |
 | [DOVA-SYNDROME](sources/dova-syndrome.md) | DOVA license (free use) | 💼 yes | not required (recommended) | Japanese free-music site. Big catalog, very creator-friendly. |
+| [THE3FORMULA](sources/the3formula.md) | THE3FORMULA Standard Royalty-Free Music License | 💼 yes | not required | $3 per track. Worldwide, perpetual, non-exclusive license for permitted creative projects. |
 
 ## Free with attribution (download, credit the artist)
 
